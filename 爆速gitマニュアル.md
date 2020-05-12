@@ -45,6 +45,11 @@
 `git push origin ブランチ名`
 
 これで，リモートの当該ブランチに作業内容が送信される．
+まだリモートにブランチが存在しない場合は
+
+`git push -u origin ブランチ名`
+
+とする．
 
 # pull request
 
